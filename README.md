@@ -23,6 +23,7 @@ The following methodologies are supported:
 ## Artifical Intelligence (AI)
 - [MITRE ATLAS v2026.06](https://github.com/AttackForge/TestSuites/blob/main/MITRE/ATLAS/mitre_atlas_v2026.06.json)
 - [OWASP AI Testing Guide 2026](https://github.com/AttackForge/TestSuites/blob/main/OWASP/AITG/owasp_ai_testing_guide_2026.json)
+- [OWASP Autonomous Penetration Testing Standard (APTS) Readiness Checklist](https://github.com/AttackForge/TestSuites/blob/main/OWASP/APTS/owasp-apts-0.1.0-readiness-checklist.json)
 - [OWASP Top 10 for Large Language Model Applications 2025](https://github.com/AttackForge/TestSuites/blob/main/OWASP/Top%2010/OWASP-LLM-Applications-Top-10-2025.json)
 
 ## Desktop Applications
